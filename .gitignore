@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+testenv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local data files
+data/*.csv
